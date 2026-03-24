@@ -1,0 +1,47 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+      - oi
+      - olá
+      - ei
+      - e aí?
+      - tudo bem?
+      - com vai?
+      - bom dia
+      - boa tarde
+      - boa noite
+      - blz!
+
+- intent: despedida
+  examples: |
+      - valeu
+      - até mais
+      - inté
+      - inté+
+      - tchau
+      - adeus
+      - te vejo por ai
+
+- intent: converter_moeda
+  examples: |
+      - Converta [100](valor) [reais](moeda_origem) em [dolares](moeda_destino)
+      - Quanto dá [300](valor) [pesos](moeda_origem) em [euros](moeda_destino)
+      - [10](valor) [libras](moeda_origem) em [pesos](moeda_destino)
+      - Quero converter [300](valor) [ienes](moeda_origem) para [reais](moeda_destino)
+      - Gostaria de converter [50](valor) [dollar](moeda_origem) em [real](moeda_destino)
+
+- intent: listar_moedas
+  examples: |
+    - Quais moedas você suporta?
+    - Me mostre as moedas disponíveis
+    - Que moedas posso usar?
+    - Lista de moedas
+
+- intent: desafia_bot
+  examples: |
+      - O que é voce
+      - Quem você pensa que é
+      - Você parece doido
+      - Você parece estranho
